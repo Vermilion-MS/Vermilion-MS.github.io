@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-Dienstleister für Unternehmen in Berlin | Maxs Computer: Büro-PC-Check, Backup und Datenrettung</title>
+  <meta name="description" content="IT-Support für kleine Unternehmen in Berlin-Lichtenrade: Büro-PC-Check mit Protokoll, Backup und Datensicherung, DSGVO-konforme Löschung und Datenrettung. Festpreise, vor Ort.">
+  <meta property="og:title" content="IT-Dienstleister für Unternehmen in Berlin | Maxs Computer">
+  <meta property="og:description" content="Büro-PC-Check, Backup, DSGVO-Löschung und Datenrettung für Büros, Praxen und Handwerksbetriebe. Festpreise, vor Ort in Berlin.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:image" content="https://maxscomputer.de/og-image.png">
+  <link rel="canonical" href="https://maxscomputer.de/b2b.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Maxs Computer",
+    "description": "IT-Dienstleister für kleine Unternehmen in Berlin-Lichtenrade: Büro-PC-Check, Backup und Datensicherung, DSGVO-konforme Festplattenlöschung, Datenrettung und Webdesign. Festpreise, vor Ort, persönlicher Ansprechpartner.",
+    "url": "https://maxscomputer.de/b2b.html",
+    "telephone": "+4917649711212",
+    "areaServed": ["Lichtenrade", "Neukölln", "Zehlendorf", "Steglitz", "Berlin", "Brandenburg"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Halker Zeile 172",
+      "addressLocality": "Berlin",
+      "addressRegion": "Berlin",
+      "postalCode": "12305",
+      "addressCountry": "DE"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "priceRange": "79 € – 1.899 €",
+    "audience": {
+      "@type": "BusinessAudience",
+      "audienceType": "Kleine Unternehmen, Büros, Praxen, Handwerksbetriebe"
+    },
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Büro-PC-Check", "description": "Regelmäßiger Wartungs-Check für Büro-PCs und Workstations mit schriftlichem Protokoll je PC." },
+        "price": "79,00",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Backup und Datensicherung", "description": "DSGVO-konforme Backup-Strategie nach 3-2-1-Regel, ransomware-resistent." },
+        "price": "69,99",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Festplatten- und SSD-Löschung", "description": "DSGVO-konforme Löschung nach NIST 800-88 oder physische Zerstörung, mit Löschzertifikat." },
+        "price": "39,99",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Datenrettung", "description": "Datenrettung und Datenwiederherstellung für HDD, SSD und SD-Karten." },
+        "price": "249,99",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Website Design und Erstellung", "description": "Moderne, schnelle, DSGVO-saubere Websites für kleine Gewerbe." },
+        "price": "899,99",
+        "priceCurrency": "EUR"
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- B2B-spezifische Ergänzungen (ergänzen style.css) --- */
+    .split-2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: stretch; }
+    /* Linke Box fuellt die volle Hoehe: Liste wird als Flex-Spalte mit gleichen Abstaenden verteilt */
+    .split-2 > .card:first-child { display: flex; flex-direction: column; }
+    .split-2 > .card:first-child .card-list { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .tier-list { list-style: none; padding: 0; margin: 0 0 18px; }
+    .tier-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--clr-border); }
+    .tier-row:last-child { border-bottom: none; }
+    .tier-row .qty { color: var(--clr-muted); font-size: .95rem; }
+    .tier-row .val { font-weight: 800; font-size: 1.2rem; color: var(--clr-accent); white-space: nowrap; }
+    .tier-row .val small { font-weight: 500; font-size: .74rem; color: var(--clr-muted); }
+    .card-price { display: inline-block; color: var(--clr-accent); font-weight: 700; font-size: .88rem; margin-bottom: 10px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .pill { background: var(--clr-surface); border: 1px solid var(--clr-accent); color: var(--clr-text); border-radius: 999px; padding: 9px 18px; font-size: .87rem; font-weight: 600; }
+    .audience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .audience-item { background: var(--clr-surface); border: 1px solid var(--clr-border); border-radius: var(--radius); padding: 26px 22px; text-align: center; transition: all var(--transition); }
+    .audience-item:hover { border-color: var(--clr-accent); transform: translateY(-4px); }
+    .audience-item h4 { font-size: 1.02rem; margin-bottom: 6px; }
+    .audience-item p { font-size: .86rem; color: var(--clr-muted); }
+    .b2b-cta-box { background: linear-gradient(135deg, rgba(59,130,246,.08), rgba(139,92,246,.08)); border: 1px solid var(--clr-accent); border-radius: var(--radius); padding: 32px; text-align: center; margin-top: 8px; }
+    .b2b-cta-box h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .b2b-cta-box p { color: var(--clr-muted); margin-bottom: 20px; }
+    @media (max-width: 900px) {
+      .split-2 { grid-template-columns: 1fr; }
+      .audience-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="Firmenlogo.png" alt="Maxs Computer">
+        <span>Maxs <strong>Computer</strong></span>
+      </a>
+      <nav class="nav">
+        <a href="#check">Büro-PC-Check</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#zielgruppe">Für wen</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="https://wa.me/4917649711212?text=Hallo%20Max%2C%20ich%20brauche%20IT-Support%20f%C3%BCr%20unser%20Unternehmen."
+           target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
+        <a href="https://cal.com/maxscomputer" target="_blank" rel="noopener" class="btn btn-primary">Termin buchen</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Für Unternehmen · Büros, Praxen und Handwerksbetriebe</span>
+        <h1>IT-Dienstleister für <span class="highlight">Unternehmen</span> in Berlin</h1>
+        <p class="hero-sub">
+          Büro-PC-Check mit schriftlichem Protokoll, Backup und Datensicherung,
+          DSGVO-konforme Löschung und Datenrettung. Festpreise, vor Ort in
+          Lichtenrade, Neukölln und Umland. Ein Ansprechpartner, der Ihre IT versteht.
+        </p>
+        <div class="hero-actions">
+          <a href="https://cal.com/maxscomputer" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Termin online buchen →</a>
+          <a href="#check" class="btn btn-ghost btn-lg">Büro-PC-Check ansehen</a>
+        </div>
+        <p class="hero-reviews">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <a href="https://g.page/r/Cbt3UmE1-l8lEBM/review" target="_blank" rel="noopener">Google-Bewertungen lesen</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="check" class="section">
+      <div class="container">
+        <h2 class="section-title">Büro-PC-Check: der regelmäßige Service für Ihre Rechner</h2>
+        <p class="section-sub">Einmal im Jahr gründlich durchgecheckt, wie der Service fürs Auto. Festpreis, vor Ort in Ihrem Büro, und ein kurzes schriftliches Protokoll je PC. Keine Überraschungen, keine unnötigen Arbeiten.</p>
+        <div class="split-2">
+          <div class="card">
+            <h3>Das ist dabei (pro PC)</h3>
+            <ul class="card-list">
+              <li><strong>Hardware-Check:</strong> Temperaturen, Lüfter, Stromversorgung, Laufwerk-Gesundheit (SSD/HDD)</li>
+              <li><strong>Gründliche Reinigung:</strong> Staub, frische Wärmeleitpaste: leiser und kühler im Alltag</li>
+              <li><strong>Software:</strong> Windows- und Treiber-Updates, Starteinträge, System-Optimierung</li>
+              <li><strong>Sicherheit:</strong> Update-Status, Benutzerrechte, Virenschutz im Check</li>
+              <li><strong>Backup-Check:</strong> ob überhaupt gesichert wird und wo</li>
+              <li><strong>Schriftliches Protokoll:</strong> was läuft, was fällig ist, was warten kann</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Preise (Festpreis, vor Ort)</h3>
+            <ul class="tier-list">
+              <li class="tier-row"><span class="qty">1–2 PCs</span><span class="val">99 € <small>je PC</small></span></li>
+              <li class="tier-row"><span class="qty">3–5 PCs</span><span class="val">89 € <small>je PC</small></span></li>
+              <li class="tier-row"><span class="qty">6 und mehr PCs</span><span class="val">79 € <small>je PC</small></span></li>
+            </ul>
+            <p class="price-note" style="text-align:left; margin-bottom:18px;">Empfehlung: 2× im Jahr (Frühjahr + Herbst), wie der Serviceintervall fürs Auto. Dauer ca. 20–30 Min. je PC, Ihr Team arbeitet einfach weiter.</p>
+            <a href="https://cal.com/maxscomputer" target="_blank" rel="noopener" class="btn btn-primary btn-full">Check terminieren →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leistungen" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Weitere Leistungen für Ihr Unternehmen</h2>
+        <p class="section-sub">Alles aus einer Hand: festpreislich, dokumentiert und mit lokalem Ansprechpartner.</p>
+        <div class="cards">
+
+          <div class="card">
+            <h3>Datenrettung und Datenwiederherstellung</h3>
+            <span class="card-price">ab 249,99 €</span>
+            <p>Wenn die Daten wieder da sein müssen: Ich rette verlorene, gelöschte oder beschädigte Daten mit realistischer Einschätzung vorab.</p>
+            <ul class="card-list">
+              <li>HDD, SSD, SATA-SSD und SD-Karten</li>
+              <li>Auch bei Boot-Fehlern und defekten Speichern</li>
+              <li>Diskret, sicher, ohne weiteren Verlust</li>
+              <li>Ehrliche Absage, wenn nichts zu retten ist</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Festplatten- und SSD-Löschung (DSGVO)</h3>
+            <span class="card-price">ab 39,99 € pro Laufwerk</span>
+            <p>Sichere Löschung nach NIST 800-88 oder physische Zerstörung, mit schriftlichem Löschzertifikat je Laufwerk als Nachweis für Ihre Dokumentation.</p>
+            <ul class="card-list">
+              <li>DSGVO-konform, Daten unwiederbringlich unlesbar</li>
+              <li>Zertifikat als haftungsrechtlicher Nachweis</li>
+              <li>B2B-Staffel: ab 5 Stück 34,99 €, ab 10 Stück 29,99 €</li>
+              <li>Abholung oder vor Ort in Lichtenrade</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Backup und Datensicherung</h3>
+            <span class="card-price">ab 69,99 €</span>
+            <p>Die größte Angst jedes Büroleiters: Datenverlust. Ich plane die optimale Backup-Strategie, damit ein Ausfall kein Datenverlust bedeutet.</p>
+            <ul class="card-list">
+              <li>3-2-1-Regel: lokal, Cloud oder hybrid</li>
+              <li>DSGVO-konform und ransomware-resistent</li>
+              <li>Automatische Backups + regelmäßige Testläufe</li>
+              <li>Verschlüsselung und Zugriffsschutz</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Website und Online-Auftritt</h3>
+            <span class="card-price">ab 899,99 €</span>
+            <p>Moderne, schnelle und DSGVO-saubere Websites für kleine Gewerbe, Praxen und Handwerksbetriebe: ein Ansprechpartner für alles.</p>
+            <ul class="card-list">
+              <li>Individuelles Design, mobiloptimiert</li>
+              <li>Inklusive Rechtstexten (Impressum, Datenschutz)</li>
+              <li>SEO-Basis, damit Sie in der Google-Suche sichtbar sind</li>
+              <li>Hosting und Pflege ab 49,99 € im Monat</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="zielgruppe" class="section">
+      <div class="container">
+        <h2 class="section-title">Für wen ich arbeite</h2>
+        <p class="section-sub">Spezialisiert auf Desktop-PCs und Workstations in kleinen Betrieben, ohne große Unternehmenspreise, mit persönlicher Note.</p>
+        <div class="audience-grid">
+          <div class="audience-item">
+            <h4>Büros und Kanzleien</h4>
+            <p>IT-Betreuung für Kanzleien, Steuerberater und kleine Büros in Berlin. Regelmäßiger Büro-PC-Check für 3–20 Arbeitsplätze statt Notfall, wenn es brennt. Ihre Rechner laufen zuverlässig, damit Sie in Ruhe arbeiten können.</p>
+          </div>
+          <div class="audience-item">
+            <h4>Praxen und Therapien</h4>
+            <p>IT-Support für Praxen und Therapien in Berlin. Praxis-PCs, Terminvergabe und Geräte laufen zuverlässig. DSGVO-konforme Löschung und Backup sind hier besonders wichtig.</p>
+          </div>
+          <div class="audience-item">
+            <h4>Handwerksbetriebe</h4>
+            <p>Computerservice für Handwerksbetriebe in Berlin. Büro-PCs, Kasse und Aufmaß-Geräte: Ich komme zu Ihnen, übernehme Ihre IT vor Ort und halte sie zuverlässig am Laufen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Unsere Zusagen</h2>
+        <div class="pill-row">
+          <span class="pill">Festpreis vor Arbeitsbeginn</span>
+          <span class="pill">Schriftliches Protokoll je PC</span>
+          <span class="pill">DSGVO-konform</span>
+          <span class="pill">24 Monate Gewährleistung</span>
+          <span class="pill">Lokaler Ansprechpartner</span>
+          <span class="pill">Rückmeldung am selben Tag</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="container">
+        <h2 class="section-title">Kontakt und Termin</h2>
+        <p class="section-sub">Der schnellste Weg: direkt online buchen, per WhatsApp oder Telefon. Alternativ per Formular, ich melde mich innerhalb von 24h.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div>
+                <strong>Termin</strong>
+                <a href="https://cal.com/maxscomputer" target="_blank" rel="noopener">Jetzt online buchen →</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Telefon</strong>
+                <a href="tel:+4917649711212">0176 497 112 12</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/4917649711212?text=Hallo%20Max%2C%20ich%20brauche%20IT-Support%20f%C3%BCr%20unser%20Unternehmen." target="_blank" rel="noopener">Chat starten →</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Adresse</strong>
+                <span>Halker Zeile 172<br>12305 Berlin</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Gebiet</strong>
+                <span>Lichtenrade, Neukölln, Zehlendorf, Steglitz und Umland</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div>
+                <strong>Erreichbar</strong>
+                <span>Mo - Sa: 09:00 - 18:00 Uhr</span><br>
+                <span>So: Geschlossen</span>
+              </div>
+            </div>
+          </div>
+
+          <form action="https://formspree.io/f/xkjnpljg" method="POST" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Ihr Name">
+              </div>
+              <div class="form-group">
+                <label for="firma">Firma</label>
+                <input type="text" id="firma" name="firma" placeholder="Unternehmensname">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone" placeholder="Für schnelle Rückmeldung">
+              </div>
+              <div class="form-group">
+                <label for="email">E-Mail *</label>
+                <input type="email" id="email" name="email" required placeholder="Ihre@firma.de">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Was brauchen Sie? *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Bitte wählen …</option>
+                <option value="buero-pc-check">Büro-PC-Check (Wartung)</option>
+                <option value="backup">Backup und Datensicherung</option>
+                <option value="datenrettung">Datenrettung</option>
+                <option value="loeschung">Festplatten-/SSD-Löschung (DSGVO)</option>
+                <option value="website">Website und Online-Auftritt</option>
+                <option value="sonstiges">Sonstiges / bin mir noch nicht sicher</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Beschreibung *</label>
+              <textarea id="message" name="message" rows="4" required
+                placeholder="Wie viele PCs? Was soll gemacht werden? Gibt es bereits einen IT-Dienstleister?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Anfrage senden →</button>
+            <p class="form-hint">Antwort innerhalb von 24h. Keine Spam-Versprechen.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo">Maxs <strong>Computer</strong></p>
+        <p class="footer-text">IT-Dienstleister für kleine Unternehmen in Berlin. Büro-PC-Check, Backup, Datenrettung und Webdesign.</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Leistungen</p>
+        <a href="#check" class="footer-link">Büro-PC-Check</a>
+        <a href="#leistungen" class="footer-link">Datenrettung</a>
+        <a href="#leistungen" class="footer-link">DSGVO-Löschung</a>
+        <a href="#leistungen" class="footer-link">Backup und Datensicherung</a>
+        <a href="index.html" class="footer-link">Privatkunden und Reparatur</a>
+      </div>
+
+      <div>
+        <p class="footer-heading">Kontakt</p>
+        <span class="footer-link">Halker Zeile 172, 12305 Berlin</span>
+        <a href="tel:+4917649711212" class="footer-link">0176 49711212</a>
+        <a href="https://wa.me/4917649711212" target="_blank" rel="noopener" class="footer-link">WhatsApp</a>
+        <a href="https://cal.com/maxscomputer" target="_blank" rel="noopener" class="footer-link">Termin online buchen</a>
+        <a href="#kontakt" class="footer-link">Kontaktformular</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">© 2026 Maxs Computer - Alle Rechte vorbehalten</p>
+      <nav class="legal-links" aria-label="Rechtliches">
+        <a href="impressum.html" class="legal-link">Impressum</a>
+        <a href="datenschutzerklärung.html" class="legal-link">Datenschutzerklärung</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.querySelector('.nav');
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        hamburger.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
