@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Blockiere Admin-Bereiche falls du welche anlegst
+Disallow: /admin/
+Disallow: /wp-admin/
+
+# Sitemap-Hinweis für Crawler
+Sitemap: https://maxscomputer.de/sitemap.xml
+
